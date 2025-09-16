@@ -14,10 +14,17 @@ Perfect for showcasing coffee products, menu items, and contact details.
 
 ---
 
+
 ## 📂 Technologies Used
 - **HTML5**  
 - **Tailwind CSS**  
 - **JavaScript**  
+
+---
+
+## 🔗 Live Demo
+👉 [View Live Project]( https://saranazari123.github.io/Coffee-Haven/)  
+
 
 ---
 ## 📬 Contact
